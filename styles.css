@@ -1,0 +1,76 @@
+@font-face {
+  font-family: "Oswald";
+  src: url('fonts/Oswald-VariableFont_wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+    margin: 0;
+}
+
+#top {
+    font-family: "Oswald";
+    font-size: 5rem;
+    background-color: white;
+    width:100%;
+}
+
+#logo {
+    padding-left: 2.5rem;
+}
+
+#container {
+    background-color: rgba(17, 86, 19, 0.9);
+    width: 100%;
+    border-top: 4px solid black;
+    display: flow-root;
+    padding-bottom: 2rem;
+}
+
+#sandbox {
+    background-color: white;
+    width:90%;
+    height:35rem;
+    margin: 5rem auto 0;
+    border: 4px solid black;
+    border-radius: 10px;
+    position: relative;
+}
+
+#field {
+    position: absolute;
+    inset: 23px;    
+}
+
+#field .vertex {
+    position: absolute;
+    margin: 0;
+    transform: translate(-50%, -50%);  
+}
+
+#palette {
+    width: 90%;
+    height:5rem;
+    margin: 1rem auto 0;
+    border: 4px solid black;
+    border-radius: 10px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+}
+
+.vertex {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: aqua;
+    border: 3px solid black;
+    cursor: grab;
+    margin-left: 2rem;
+}
+
+.vertex:active {
+    cursor: grabbing;
+}
